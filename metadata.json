@@ -1,0 +1,6 @@
+{
+  "name": "标证通登录流程",
+  "description": "新点标证通小程序登录与一键授权流程交互界面，包含手机号验证码登录、账号密码登录、微信一键授权手机号弹窗及隐私协议确认。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
